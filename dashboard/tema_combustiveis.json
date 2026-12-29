@@ -1,0 +1,57 @@
+{
+  "name": "Combustiveis ANP",
+  "dataColors": ["#1B6CA8", "#F28E2B", "#59A14F", "#E15759", "#76B7B2", "#EDC948", "#B07AA1", "#9C755F"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1B6CA8",
+  "good": "#59A14F",
+  "neutral": "#EDC948",
+  "bad": "#E15759",
+  "maximum": "#1B6CA8",
+  "center": "#F4F6F9",
+  "minimum": "#F28E2B",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1B3A57" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#252423" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#605E5C" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold",
+            "fontColor": { "solid": { "color": "#252423" } }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E1E5EA" } },
+            "radius": 8
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
